@@ -422,6 +422,17 @@ footer{margin-top:120px; border-top:1px solid var(--line); padding-top:44px; ove
   .js [data-reveal]{opacity:1; transform:none;}
   .lid{transform:none !important;}
 }
+
+/* project mockups: employee directory + coinscope */
+.emp{display:flex; justify-content:space-between; align-items:center; background:#fff; border:1px solid #E6E8E4; border-radius:10px; padding:7px 9px; margin-bottom:6px;}
+.emp b{display:block; font-size:1.05em;} .emp small{color:#868C95;}
+.emp.hl{background:#E6F6EC; border-color:#8FD4AE;}
+.emp .yrs{font-weight:800; font-size:1.05em;} .emp.hl .yrs{color:#1F6B4F;}
+.emp .b5{font-size:.8em; font-weight:700; color:#fff; background:#1F6B4F; border-radius:6px; padding:2px 5px; margin-left:4px;}
+.sumrow{display:flex; gap:5px; margin-bottom:9px;} .sumrow div{flex:1; background:#fff; border:1px solid #E6E8E4; border-radius:9px; padding:6px; text-align:center;} .sumrow strong{display:block; font-size:1.3em;} .sumrow small{color:#868C95;}
+.coin{display:flex; justify-content:space-between; align-items:center; padding:8px 2px; border-bottom:1px solid #E6E8E4;}
+.coin b{display:block;} .coin small{color:#868C95;} .coin .up{color:#1F6B4F; font-weight:700;} .coin .dn{color:#B4412F; font-weight:700;} .coin .r{text-align:right;}
+.links{display:flex; flex-wrap:wrap; gap:10px;}
 </style>
 </head>
 <body>
@@ -600,7 +611,7 @@ footer{margin-top:120px; border-top:1px solid var(--line); padding-top:44px; ove
   <section class="wrap block" id="projects">
     <div class="sec-head">
       <div><span class="badge" data-reveal>Selected work</span><h2 class="sec-title" data-reveal>Things I've Built<span class="dot">.</span></h2><p class="sec-lede" data-reveal>Production software for real people, from the mobile app to the admin behind it.</p></div>
-      <div class="sec-meta" data-reveal><span class="tagm"><b>03</b> / 03 SYSTEMS</span><span class="tagm">↓ Scroll to unveil showcase</span></div>
+      <div class="sec-meta" data-reveal><span class="tagm"><b>05</b> / 05 SYSTEMS</span><span class="tagm">↓ Scroll to unveil showcase</span></div>
     </div>
 
     <div class="ptabs">
@@ -608,13 +619,15 @@ footer{margin-top:120px; border-top:1px solid var(--line); padding-top:44px; ove
         <li><a href="#p1" class="on mono">01 Aura Checkin</a></li>
         <li><a href="#p2" class="mono">02 Aura Admin</a></li>
         <li><a href="#p3" class="mono">03 HRMS &amp; Payroll</a></li>
+        <li><a href="#p4" class="mono">04 Employee Directory</a></li>
+        <li><a href="#p5" class="mono">05 Coinscope</a></li>
       </ul>
-      <div class="prog mono"><span id="pcount">PROJECT 1 OF 3</span><i><b id="pbar"></b></i></div>
+      <div class="prog mono"><span id="pcount">PROJECT 1 OF 5</span><i><b id="pbar"></b></i></div>
     </div>
 
     <div class="stack">
       <article class="proj" id="p1">
-        <div class="ptop"><div class="l"><span class="cnt mono"><b>01</b> / 03</span><span class="badge">Featured project</span></div><span class="yr mono">2024 · PRODUCTION</span></div>
+        <div class="ptop"><div class="l"><span class="cnt mono"><b>01</b> / 05</span><span class="badge">Featured project</span></div><span class="yr mono">2024 · PRODUCTION</span></div>
         <div class="pbody">
           <div>
             <p class="kick mono">MOBILE APP · FLUTTER + LARAVEL</p>
@@ -648,7 +661,7 @@ footer{margin-top:120px; border-top:1px solid var(--line); padding-top:44px; ove
       </article>
 
       <article class="proj" id="p2">
-        <div class="ptop"><div class="l"><span class="cnt mono"><b>02</b> / 03</span></div><span class="yr mono">2025 · PRODUCTION</span></div>
+        <div class="ptop"><div class="l"><span class="cnt mono"><b>02</b> / 05</span></div><span class="yr mono">2025 · PRODUCTION</span></div>
         <div class="pbody">
           <div>
             <p class="kick mono">ADMIN PLATFORM · LARAVEL FILAMENT</p>
@@ -679,15 +692,15 @@ footer{margin-top:120px; border-top:1px solid var(--line); padding-top:44px; ove
       </article>
 
       <article class="proj" id="p3">
-        <div class="ptop"><div class="l"><span class="cnt mono"><b>03</b> / 03</span></div><span class="yr prog-dot mono">2026 · IN PROGRESS</span></div>
+        <div class="ptop"><div class="l"><span class="cnt mono"><b>03</b> / 05</span></div><span class="yr prog-dot mono">2026 · PLANNING</span></div>
         <div class="pbody">
           <div>
             <p class="kick mono">HRMS · ATTENDANCE TO PAYROLL</p>
             <h3>HRMS &amp; Payroll</h3>
-            <p class="d">Extending the attendance system into a full HRMS: one data model for attendance, leave and pay, so payroll comes straight from verified check-ins instead of spreadsheets.</p>
+            <p class="d">Planning the extension of the attendance system into a full HRMS: one data model for attendance, leave and pay, so payroll comes straight from verified check-ins instead of spreadsheets.</p>
             <div class="feat"><span>Unified data model</span><span>Leave tracking</span><span>Payroll runs</span></div>
             <div class="tech"><span>Laravel</span><span>Filament</span><span>MySQL</span><span>Flutter</span></div>
-            <span class="tagm">Currently building</span>
+            <span class="tagm">In planning</span>
           </div>
           <div class="browser">
             <div class="bar"><i></i><i></i><i></i><div class="url mono"><span>hrms · payroll</span></div></div>
@@ -702,6 +715,65 @@ footer{margin-top:120px; border-top:1px solid var(--line); padding-top:44px; ove
           </div>
         </div>
         <div class="pfoot mono"><span>PLANNED ARCHITECTURE</span><span>Laravel · Filament · MySQL · Flutter</span></div>
+      </article>
+
+      <article class="proj" id="p4">
+        <div class="ptop"><div class="l"><span class="cnt mono"><b>04</b> / 05</span></div><span class="yr mono">2026 · LIVE DEMO</span></div>
+        <div class="pbody">
+          <div>
+            <p class="kick mono">FULL STACK · LARAVEL API + FLUTTER</p>
+            <h3>Employee Directory</h3>
+            <p class="d">An employee list that highlights active staff with more than 5 years of service. I defined the edge precisely: exactly 5 years does not count, 5 years and 1 day does. The server decides, so the rule lives in one place.</p>
+            <div class="feat"><span>Spec-first build</span><span>Boundary-tested rule</span><span>23 automated tests</span></div>
+            <div class="tech"><span>Laravel</span><span>PHP</span><span>SQLite</span><span>Flutter</span><span>Provider</span><span>Docker</span><span>GitHub Actions</span></div>
+            <div class="links"><a class="btn amber" href="https://github.com/smk-1521/employee-directory" target="_blank" rel="noopener">View on GitHub <i>↗</i></a><a class="btn" href="https://github.com/smk-1521/employee-directory/releases/tag/v1.0.0" target="_blank" rel="noopener">Android APK</a></div>
+          </div>
+          <div class="phonewrap">
+            <div class="phone"><div class="screen">
+              <div class="app-top"><b>Employees</b><span>Today</span></div>
+              <div class="sumrow"><div><strong>12</strong><small>Total</small></div><div><strong>10</strong><small>Active</small></div><div><strong>4</strong><small>5+ yrs</small></div></div>
+              <div class="emp hl"><span><b>Aarav Sharma<i class="b5">5+ yrs</i></b><small>Salon Manager</small></span><span class="yrs">9.2</span></div>
+              <div class="emp hl"><span><b>Divya Iyer<i class="b5">5+ yrs</i></b><small>5 years + 1 day</small></span><span class="yrs">5.0</span></div>
+              <div class="emp"><span><b>Karthik Reddy</b><small>Exactly 5 years</small></span><span class="yrs">4.9</span></div>
+              <div class="emp"><span><b>Rahul Verma</b><small>Inactive</small></span><span class="yrs">6.1</span></div>
+              <div class="emp"><span><b>Meera Krishnan</b><small>Makeup Artist</small></span><span class="yrs">3.0</span></div>
+            </div></div>
+          </div>
+        </div>
+        <div class="pfoot mono"><span>DEPLOYED ARCHITECTURE</span><span>Flutter · Laravel REST API · SQLite · Docker on Render · CI</span></div>
+      </article>
+
+      <article class="proj" id="p5">
+        <div class="ptop"><div class="l"><span class="cnt mono"><b>05</b> / 05</span></div><span class="yr mono">2026 · LIVE DEMO</span></div>
+        <div class="pbody">
+          <div>
+            <p class="kick mono">MOBILE APP · FLUTTER + NODE.JS BACKEND</p>
+            <h3>Coinscope</h3>
+            <p class="d">A crypto research app: a live market list, a detail screen for each coin and a watchlist. The app never calls CoinGecko directly. A Node.js/Express backend sits in between, so the free API's rate limits never reach the user.</p>
+            <p class="d">The backend caches responses, merges identical requests that arrive together into one upstream call, and falls back to the last good data when CoinGecko is slow or rate-limited. The watchlist is saved per device on the server and updates instantly in the app.</p>
+            <div class="feat"><span>Response caching</span><span>Request de-duplication</span><span>Rate-limit fallbacks</span><span>Per-device watchlist</span><span>Tests + CI on every push</span></div>
+            <div class="tech"><span>Flutter</span><span>Dart</span><span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>CoinGecko API</span><span>Render</span><span>GitHub Actions</span></div>
+            <div class="links"><a class="btn amber" href="https://github.com/smk-1521/coinscope" target="_blank" rel="noopener">View on GitHub <i>↗</i></a><a class="btn" href="https://github.com/smk-1521/coinscope/releases/tag/v1.0.0" target="_blank" rel="noopener">Android APK</a><a class="btn" href="https://coinscope-api-l5g1.onrender.com" target="_blank" rel="noopener">Live API</a></div>
+          </div>
+          <div class="phonewrap">
+            <div class="phone"><div class="screen">
+              <div class="app-top"><b>Markets</b><span>Watchlist</span></div>
+              <div class="coin"><span><b>Bitcoin</b><small>BTC · ★</small></span><span class="r"><b>Live</b><small class="up">▲ 24h</small></span></div>
+              <div class="coin"><span><b>Ethereum</b><small>ETH · ★</small></span><span class="r"><b>Live</b><small class="up">▲ 24h</small></span></div>
+              <div class="coin"><span><b>Solana</b><small>SOL</small></span><span class="r"><b>Live</b><small class="dn">▼ 24h</small></span></div>
+              <div class="coin"><span><b>XRP</b><small>XRP</small></span><span class="r"><b>Live</b><small class="up">▲ 24h</small></span></div>
+              <div class="queue"><span>Served from cache</span><span>OK</span></div>
+            </div></div>
+            <div class="phone small"><div class="screen">
+              <div class="app-top"><b>Bitcoin</b><span>BTC</span></div>
+              <div class="offline"><b>Market cap</b><small>Rank and dominance</small></div>
+              <div class="offline"><b>Supply</b><small>Circulating · max</small></div>
+              <div class="offline"><b>All-time high</b><small>Price and date</small></div>
+              <div class="done">Added to watchlist</div>
+            </div></div>
+          </div>
+        </div>
+        <div class="pfoot mono"><span>DEPLOYED ARCHITECTURE</span><span>Flutter app → Node.js/Express proxy (cache · de-dup · fallback) → CoinGecko · Render · CI</span></div>
       </article>
     </div>
   </section>
@@ -904,8 +976,8 @@ function logo(slug, color, name){
   var so=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('active');}); var id=e.target.id==='station'?'top':e.target.id; (map[id]||map.top).classList.add('active'); } }); },{rootMargin:'-45% 0px -50% 0px'});
   ['top','station','about','projects','education','skills','contact'].forEach(function(id){ var s=document.getElementById(id); if(s) so.observe(s); });
   var ptabs=document.querySelectorAll('#ptabs a'), bar=document.getElementById('pbar'), cnt=document.getElementById('pcount');
-  var po=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ var i=['p1','p2','p3'].indexOf(e.target.id); ptabs.forEach(function(a,k){ a.classList.toggle('on',k===i); }); bar.style.width=((i+1)/3*100)+'%'; cnt.textContent='PROJECT '+(i+1)+' OF 3'; } }); },{rootMargin:'-40% 0px -55% 0px'});
-  ['p1','p2','p3'].forEach(function(id){ po.observe(document.getElementById(id)); });
+  var po=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ var i=['p1','p2','p3','p4','p5'].indexOf(e.target.id); ptabs.forEach(function(a,k){ a.classList.toggle('on',k===i); }); bar.style.width=((i+1)/5*100)+'%'; cnt.textContent='PROJECT '+(i+1)+' OF 5'; } }); },{rootMargin:'-40% 0px -55% 0px'});
+  ['p1','p2','p3','p4','p5'].forEach(function(id){ po.observe(document.getElementById(id)); });
 })();
 
 /* footer: dot-matrix name; dots swirl away from the pointer and spring back */
