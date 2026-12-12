@@ -433,6 +433,11 @@ footer{margin-top:120px; border-top:1px solid var(--line); padding-top:44px; ove
 .coin{display:flex; justify-content:space-between; align-items:center; padding:8px 2px; border-bottom:1px solid #E6E8E4;}
 .coin b{display:block;} .coin small{color:#868C95;} .coin .up{color:#1F6B4F; font-weight:700;} .coin .dn{color:#B4412F; font-weight:700;} .coin .r{text-align:right;}
 .links{display:flex; flex-wrap:wrap; gap:10px;}
+.cprice{font-size:1.5em; font-weight:800; margin:2px 0 8px; display:flex; align-items:center; gap:8px;} .cprice i{font-style:normal; font-size:.6em; padding:2px 6px; border-radius:6px;} .cprice i.up{background:#E3F5EB; color:#1F7A4F;}
+.crange{display:flex; gap:4px; margin-bottom:6px;} .crange span{flex:1; text-align:center; font-size:.85em; padding:3px 0; border-radius:6px; color:#6B717B;} .crange span.on{background:#16181C; color:#fff; font-weight:700;}
+.cchart{width:100%; height:120px; display:block; background:#fff; border:1px solid #E6E8E4; border-radius:10px; padding:6px 2px; margin-bottom:8px;}
+.cstats{display:grid; grid-template-columns:1fr 1fr; gap:5px;} .cstats div{background:#fff; border:1px solid #E6E8E4; border-radius:9px; padding:6px 8px;} .cstats small{display:block; color:#868C95;} .cstats b{font-size:1.05em;}
+.spk{width:55px; height:20px;}
 </style>
 </head>
 <body>
@@ -757,19 +762,20 @@ footer{margin-top:120px; border-top:1px solid var(--line); padding-top:44px; ove
           </div>
           <div class="phonewrap">
             <div class="phone"><div class="screen">
-              <div class="app-top"><b>Markets</b><span>Watchlist</span></div>
-              <div class="coin"><span><b>Bitcoin</b><small>BTC · ★</small></span><span class="r"><b>Live</b><small class="up">▲ 24h</small></span></div>
-              <div class="coin"><span><b>Ethereum</b><small>ETH · ★</small></span><span class="r"><b>Live</b><small class="up">▲ 24h</small></span></div>
-              <div class="coin"><span><b>Solana</b><small>SOL</small></span><span class="r"><b>Live</b><small class="dn">▼ 24h</small></span></div>
-              <div class="coin"><span><b>XRP</b><small>XRP</small></span><span class="r"><b>Live</b><small class="up">▲ 24h</small></span></div>
-              <div class="queue"><span>Served from cache</span><span>OK</span></div>
+              <div class="app-top"><b>Bitcoin</b><span>BTC · ★</span></div>
+              <div class="cprice">Live price <i class="up">▲ 24h</i></div>
+              <div class="crange"><span>24H</span><span class="on">7D</span><span>30D</span><span>1Y</span></div>
+              <svg class="cchart" viewBox="0 0 184 92" preserveAspectRatio="none"><line x1="8.9" y1="6.0" x2="8.9" y2="23.8" stroke="#D04A35" stroke-width="1"/><rect x="5.9" y="10.3" width="6" height="4.8" rx="1" fill="#D04A35"/><line x1="18.7" y1="7.4" x2="18.7" y2="36.1" stroke="#D04A35" stroke-width="1"/><rect x="15.7" y="15.1" width="6" height="14.8" rx="1" fill="#D04A35"/><line x1="28.4" y1="22.5" x2="28.4" y2="48.6" stroke="#D04A35" stroke-width="1"/><rect x="25.4" y="29.9" width="6" height="15.4" rx="1" fill="#D04A35"/><line x1="38.2" y1="41.8" x2="38.2" y2="49.5" stroke="#D04A35" stroke-width="1"/><rect x="35.2" y="45.3" width="6" height="1.2" rx="1" fill="#D04A35"/><line x1="48.0" y1="35.5" x2="48.0" y2="50.6" stroke="#D04A35" stroke-width="1"/><rect x="45.0" y="45.8" width="6" height="1.2" rx="1" fill="#D04A35"/><line x1="57.8" y1="38.0" x2="57.8" y2="66.7" stroke="#D04A35" stroke-width="1"/><rect x="54.8" y="46.5" width="6" height="8.8" rx="1" fill="#D04A35"/><line x1="67.6" y1="43.6" x2="67.6" y2="67.0" stroke="#1F9D63" stroke-width="1"/><rect x="64.6" y="50.1" width="6" height="5.3" rx="1" fill="#1F9D63"/><line x1="77.3" y1="39.5" x2="77.3" y2="71.5" stroke="#D04A35" stroke-width="1"/><rect x="74.3" y="50.1" width="6" height="15.9" rx="1" fill="#D04A35"/><line x1="87.1" y1="61.9" x2="87.1" y2="83.6" stroke="#D04A35" stroke-width="1"/><rect x="84.1" y="65.9" width="6" height="12.0" rx="1" fill="#D04A35"/><line x1="96.9" y1="58.5" x2="96.9" y2="86.0" stroke="#1F9D63" stroke-width="1"/><rect x="93.9" y="63.1" width="6" height="14.8" rx="1" fill="#1F9D63"/><line x1="106.7" y1="49.1" x2="106.7" y2="70.9" stroke="#1F9D63" stroke-width="1"/><rect x="103.7" y="55.3" width="6" height="7.8" rx="1" fill="#1F9D63"/><line x1="116.4" y1="51.9" x2="116.4" y2="75.3" stroke="#D04A35" stroke-width="1"/><rect x="113.4" y="55.3" width="6" height="15.2" rx="1" fill="#D04A35"/><line x1="126.2" y1="54.4" x2="126.2" y2="76.3" stroke="#1F9D63" stroke-width="1"/><rect x="123.2" y="61.1" width="6" height="9.4" rx="1" fill="#1F9D63"/><line x1="136.0" y1="48.5" x2="136.0" y2="66.7" stroke="#1F9D63" stroke-width="1"/><rect x="133.0" y="55.5" width="6" height="5.6" rx="1" fill="#1F9D63"/><line x1="145.8" y1="32.4" x2="145.8" y2="60.6" stroke="#1F9D63" stroke-width="1"/><rect x="142.8" y="41.6" width="6" height="13.9" rx="1" fill="#1F9D63"/><line x1="155.6" y1="28.8" x2="155.6" y2="52.3" stroke="#1F9D63" stroke-width="1"/><rect x="152.6" y="36.4" width="6" height="5.2" rx="1" fill="#1F9D63"/><line x1="165.3" y1="19.5" x2="165.3" y2="48.0" stroke="#1F9D63" stroke-width="1"/><rect x="162.3" y="25.0" width="6" height="11.4" rx="1" fill="#1F9D63"/><line x1="175.1" y1="18.4" x2="175.1" y2="47.7" stroke="#D04A35" stroke-width="1"/><rect x="172.1" y="25.0" width="6" height="13.0" rx="1" fill="#D04A35"/></svg>
+              <div class="cstats"><div><small>Market cap</small><b>Rank #1</b></div><div><small>24h volume</small><b>Live</b></div><div><small>Circulating</small><b>Supply</b></div><div><small>All-time high</small><b>Price · date</b></div></div>
+              <div class="done">In your watchlist</div>
             </div></div>
             <div class="phone small"><div class="screen">
-              <div class="app-top"><b>Bitcoin</b><span>BTC</span></div>
-              <div class="offline"><b>Market cap</b><small>Rank and dominance</small></div>
-              <div class="offline"><b>Supply</b><small>Circulating · max</small></div>
-              <div class="offline"><b>All-time high</b><small>Price and date</small></div>
-              <div class="done">Added to watchlist</div>
+              <div class="app-top"><b>Markets</b><span>Top coins</span></div>
+              <div class="coin"><span><b>Bitcoin</b><small>BTC</small></span><svg class="spk" viewBox="0 0 55 20"><polyline points="0,18.0 5,12.1 10,7.5 15,10.5 20,9.9 25,9.9 30,7.0 35,2.0 40,7.4 45,13.8 50,8.1 55,8.4" fill="none" stroke="#1F9D63" stroke-width="1.6"/></svg></div>
+              <div class="coin"><span><b>Ethereum</b><small>ETH</small></span><svg class="spk" viewBox="0 0 55 20"><polyline points="0,14.2 5,7.4 10,12.9 15,18.0 20,12.8 25,8.9 30,5.9 35,7.9 40,5.8 45,3.7 50,2.0 55,6.1" fill="none" stroke="#1F9D63" stroke-width="1.6"/></svg></div>
+              <div class="coin"><span><b>Solana</b><small>SOL</small></span><svg class="spk" viewBox="0 0 55 20"><polyline points="0,2.0 5,2.0 10,4.1 15,3.4 20,2.4 25,8.1 30,14.4 35,11.0 40,14.3 45,18.0 50,12.7 55,13.6" fill="none" stroke="#D04A35" stroke-width="1.6"/></svg></div>
+              <div class="coin"><span><b>XRP</b><small>XRP</small></span><svg class="spk" viewBox="0 0 55 20"><polyline points="0,2.0 5,6.9 10,7.7 15,11.9 20,17.3 25,18.0 30,11.6 35,6.7 40,2.4 45,5.7 50,4.5 55,7.0" fill="none" stroke="#1F9D63" stroke-width="1.6"/></svg></div>
+              <div class="queue"><span>Served from cache</span><span>OK</span></div>
             </div></div>
           </div>
         </div>
